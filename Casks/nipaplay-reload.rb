@@ -1,6 +1,6 @@
 cask "nipaplay-reload" do
-  version "1.11.11" # 会被自动更新
-  sha256 "667e28a9f0f727024178756304803adffbcf3e7a30822d71e71d1c9710c03af5" # 会被自动更新
+  version "1.11.12" # 会被自动更新
+  sha256 "ee55c871d54f2d9e5f49f5bf7a762f9f4f2ae1a6037534f93642f67d51fe6601" # 会被自动更新
 
   # --- 修改这里 --- #
   # URL 指向 .dmg 文件，并且文件名与您的构建脚本匹配
